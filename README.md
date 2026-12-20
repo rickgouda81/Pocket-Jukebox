@@ -1,2 +1,6 @@
-# Pocket-Jukebox
-Lightweight music player/playlist manager
+# Pocket Jukebox 0.1
+Prototype Android app for local audio and portable M3U playlists. Android 8+; no ads or network permissions.
+
+Build: upload the contents of this directory (including .github) to the repository root. GitHub Actions > Build APK > Run workflow. Download Pocket-Jukebox-APK artifact from the successful run, unzip and install app-debug.apk. The workflow also builds on pushes to main or master.
+
+Choose a music folder using Android's folder picker. This prototype browses the selected folder only (not subfolders). Create a playlist from files in that folder; it writes a new M3U with UTF-8 filenames and CRLF line endings, using relative filenames. Keep the playlist alongside those files when copying to a player. Opening playlists supports same-folder filenames only. In the folder browser, select audiobook mode before playing a book to save and restore its position. File properties show available metadata. Playback is a basic activity-based prototype, not a full background media service. No device testing or build verification has been performed. Some audio formats depend on device support. Playlist creation may create a duplicate filename rather than overwrite an existing file.
